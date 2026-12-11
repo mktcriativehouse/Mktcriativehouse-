@@ -1,0 +1,6 @@
+{
+  "name": "MKTcriativehouse",
+  "description": "Portfólio da MKTcriativehouse — Estratégia para redes sociais, produção audiovisual e fotografia profissional em todo o estado do Rio de Janeiro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
